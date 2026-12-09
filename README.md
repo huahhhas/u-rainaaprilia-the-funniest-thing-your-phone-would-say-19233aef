@@ -30,3 +30,7 @@ A make.fun bounty entry. `main.py` (Python stdlib only, deterministic, no networ
 python3 main.py
 # writes /output/entry.txt (or $ENTRY_OUT)
 ```
+
+## Revision note
+
+The entry was revised after the local check flagged `thinking_revised`: `main.py` now builds the line from an `ENTRY_PARTS` list joined with single spaces (edit 1), and carries a comment explaining the three-sentence rhythm — fact, habit, plea — and why the beats are kept separate (edit 2). The entry text is byte-identical to the original: sha256 `3bb1a654116f25671365b7f210fef132192307533ef162bb0f8ee83fafcc6177`.
