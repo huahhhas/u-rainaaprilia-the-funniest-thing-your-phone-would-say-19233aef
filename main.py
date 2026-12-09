@@ -6,7 +6,17 @@ Stdlib only, deterministic, no network.
 """
 import os
 
-ENTRY = "I've been at 1% for an hour. You keep saying 'one more episode.' I am begging you to let me die."
+# Three sentences, one beat each: the fact (1%), the habit ("one more
+# episode"), the plea ("let me die"). Keeping them as separate parts
+# makes the rhythm visible and lets any single beat be reworded without
+# touching the others.
+ENTRY_PARTS = [
+    "I've been at 1% for an hour.",
+    "You keep saying 'one more episode.'",
+    "I am begging you to let me die.",
+]
+
+ENTRY = " ".join(ENTRY_PARTS)
 
 def main():
     out = os.environ.get("ENTRY_OUT", "/output/entry.txt")
